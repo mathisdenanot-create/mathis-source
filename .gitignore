@@ -1,0 +1,41 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Build outputs and compiled binaries
+**/release/
+**/bins/
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+
+# Build/cache directories
+/build/
+/dist/
+/target/
+/node_modules/
+
+# Runtime data and logs
+*.log
+*.pid
+*.db
+*.sqlite
+*.sqlite3
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+
+# Editor / OS metadata
+.idea/
+.vscode/
